@@ -1,1 +1,1 @@
-**This Repository consists solutions all 4 Del Assignments**
+**This Repository consists solutions for all 4 Del Assignments**
